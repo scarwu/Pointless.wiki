@@ -1,4 +1,4 @@
-## Auto-install
+## Auto
 
 ### Linux
 
@@ -7,7 +7,7 @@
 ### Mac OS & Windows
 Coming Soon...
 
-## Manual-install
+## Manual
 
 ### Linux
 
