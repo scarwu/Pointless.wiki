@@ -16,7 +16,13 @@
 ## Package PHP files
 
 	cd /path/to/Pointless
-	./build.php
+ 	./build.php
+
+## Project files structure
+
+
+## User blog files structure
+
 
 ## Last
 
