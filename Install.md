@@ -19,6 +19,6 @@ Coming Soon...
 Coming Soon...
 
 ## Update
-Using command `update` to update `Pointless` with administrator permission.
+Using command `update` to update `Pointless` with root(administrator privileges).
 
 	sudo poi update
