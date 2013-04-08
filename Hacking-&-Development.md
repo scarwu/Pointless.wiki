@@ -20,4 +20,4 @@
 
 ## Last
 
-[Pull request](https://github.com/scarwu/Pointless/pulls) and [Issue](https://github.com/scarwu/Pointless/issues?state=open).
+[Pull request](https://github.com/scarwu/Pointless/pulls) and [Submit issue](https://github.com/scarwu/Pointless/issues?state=open).
