@@ -23,3 +23,6 @@ A Useful Static Blog Generator
 * Github CNAME
 * Google Analystics
 * DISQUS Comment System
+
+## For More?
+[Please watch here.](https://github.com/scarwu/Pointless/wiki/_pages)
