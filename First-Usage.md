@@ -6,12 +6,12 @@ First, you have to initialize your blog folder. This folder will be store all yo
 
 ## Configure
 
-Second, setting your blog.
+Second, Configuring your blog information.
 
 	poi config
 
 ## Generate HTML
 
-Third, generating your blog.
+Third, generating your blog. This command will be create HTML files.
 
 	poi gen
