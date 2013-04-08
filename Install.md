@@ -17,3 +17,8 @@ Coming Soon...
 
 ### Mac OS & Windows
 Coming Soon...
+
+## Update
+Using command update with administrator permission.
+
+	sudo poi update
