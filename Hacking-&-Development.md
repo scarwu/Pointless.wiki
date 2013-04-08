@@ -23,6 +23,19 @@
 
 ## User blog files structure
 
+	.
+	├── Config.php
+	├── Deploy
+	├── Extension
+	├── Markdown
+	├── Public
+	├── Resource
+	└── Theme
+	    └── Classic
+	        ├── Css
+	        ├── Js
+	        ├── Script
+	        └── Template
 
 ## Last
 
