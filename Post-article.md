@@ -1,7 +1,9 @@
 ## New article
 
 Add new article to your blog.
+
 	poi add
+
 This command will be create new article after Q&A. Default using vi to edit article, and you can changing it.
 
 ## Edit article 
