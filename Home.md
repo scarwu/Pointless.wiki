@@ -2,7 +2,7 @@
 
 [Getting Started](https://github.com/scarwu/Pointless/wiki/Getting-Started)
 
-Command
+### Commands
 * [Home](https://github.com/scarwu/Pointless/wiki/Command:-Home)
 * [Add, Edit, Delete](https://github.com/scarwu/Pointless/wiki/Command:-Add,-Edit,-Delete)
 * [Gen](https://github.com/scarwu/Pointless/wiki/Command:-Gen)
