@@ -1,4 +1,4 @@
-This command is used to control and switch any blog.
+This command is used to control and switch any blog folder.
 
 `poi home`
 
