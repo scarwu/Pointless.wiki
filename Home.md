@@ -9,3 +9,5 @@
 [Command: Gen](https://github.com/scarwu/Pointless/wiki/Command:-Gen)
 
 [Command: Server](https://github.com/scarwu/Pointless/wiki/Command:-Server)
+
+[Command: Deploy](https://github.com/scarwu/Pointless/wiki/Command:-Deploy)
