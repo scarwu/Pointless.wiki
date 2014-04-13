@@ -1,1 +1,1 @@
-[Setting Started](https://github.com/scarwu/Pointless/wiki/Getting-Started)
+[Getting Started](https://github.com/scarwu/Pointless/wiki/Getting-Started)
