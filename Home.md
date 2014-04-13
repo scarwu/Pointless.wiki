@@ -1,8 +1,9 @@
 ### Guide
 
-[Getting Started](https://github.com/scarwu/Pointless/wiki/Getting-Started)
+* [Getting Started](https://github.com/scarwu/Pointless/wiki/Getting-Started)
 
 ### Commands
+
 * [Home](https://github.com/scarwu/Pointless/wiki/Command:-Home)
 * [Add, Edit, Delete](https://github.com/scarwu/Pointless/wiki/Command:-Add,-Edit,-Delete)
 * [Gen](https://github.com/scarwu/Pointless/wiki/Command:-Gen)
