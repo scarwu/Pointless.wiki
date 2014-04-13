@@ -12,4 +12,4 @@ Initialize new blog and point to it.
 
 `poi home set <path or not>`
 
-Let the `Pointless` point to new path.
+Let the `Pointless` point to a new path.
