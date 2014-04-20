@@ -1,6 +1,6 @@
 ### Strucrue
 
-    Your Blog
+    Path to your blog
     ├── Config.php
     ├── Deploy
     ├── Extension
