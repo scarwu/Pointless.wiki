@@ -1,6 +1,7 @@
 ### Guide
 
 * [Getting Started](https://github.com/scarwu/Pointless/wiki/Getting-Started)
+* [Folder Structure](https://github.com/scarwu/Pointless/wiki/Folder-Structure)
 
 ### Commands
 
