@@ -6,7 +6,7 @@ It's show posts status.
 
 `poi post add`
 
-Add a new post and you can choose `Static Page` or `Blog Article` to posting.
+Add a new post and you can choose `Blog Describe` or `Blog Article` to posting.
 
 `poi post edit`
 
