@@ -24,6 +24,9 @@ poi blog build
 
 # Start build-in server and location is http://localhost:3000
 poi server start
+
+# Self-update
+poi update
 ~~~
 
 ## Commands
