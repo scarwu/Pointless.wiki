@@ -4,7 +4,7 @@ This command is used to control and switch any blog folder.
 
 Show current blog folder path.
 
-`poi blog init <path>`
+`poi blog init <path or not>`
 
 Initialize new blog and point to it.
 
