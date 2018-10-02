@@ -10,9 +10,25 @@
 sudo curl https://raw.github.com/scarwu/Pointless/master/scripts/install.sh | sh
 ~~~
 
+## Basic Using
+
+~~~
+# Initialize a new blog
+poi blog init
+
+# Add new post
+poi post add
+
+# Generate static files
+poi blog build
+
+# Start build-in server and location is http://localhost:3000
+poi server start
+~~~
+
 ## Commands
 
-* [Blog](https://github.com/scarwu/Pointless/wiki/command-blog)
-* [Post](https://github.com/scarwu/Pointless/wiki/command-post)
-* [Server](https://github.com/scarwu/Pointless/wiki/command-server)
-* [Update](https://github.com/scarwu/Pointless/wiki/command-update)
+* [Blog](https://github.com/scarwu/Pointless/wiki/Command:-Blog)
+* [Post](https://github.com/scarwu/Pointless/wiki/Command:-Post)
+* [Server](https://github.com/scarwu/Pointless/wiki/Command:-Server)
+* [Update](https://github.com/scarwu/Pointless/wiki/Command:-Update)
