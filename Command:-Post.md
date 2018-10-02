@@ -1,4 +1,4 @@
-This commands is used to control posts.
+This command is used to control posts.
 
 `poi post`
 
