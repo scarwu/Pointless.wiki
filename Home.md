@@ -34,4 +34,3 @@ poi update
 * [Blog](https://github.com/scarwu/Pointless/wiki/Command:-Blog)
 * [Post](https://github.com/scarwu/Pointless/wiki/Command:-Post)
 * [Server](https://github.com/scarwu/Pointless/wiki/Command:-Server)
-* [Update](https://github.com/scarwu/Pointless/wiki/Command:-Update)
