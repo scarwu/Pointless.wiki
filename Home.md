@@ -1,12 +1,18 @@
-### Guide
+## Getting Started
 
-* [Getting Started](https://github.com/scarwu/Pointless/wiki/Getting-Started)
-* [Folder Structure](https://github.com/scarwu/Pointless/wiki/Folder-Structure)
+### Requirement
 
-### Commands
+* PHP 7.0
 
-* [Home](https://github.com/scarwu/Pointless/wiki/Command:-Home)
-* [Add, Edit, Delete](https://github.com/scarwu/Pointless/wiki/Command:-Add,-Edit,-Delete)
-* [Gen](https://github.com/scarwu/Pointless/wiki/Command:-Gen)
-* [Server](https://github.com/scarwu/Pointless/wiki/Command:-Server)
-* [Deploy](https://github.com/scarwu/Pointless/wiki/Command:-Deploy)
+### Install
+
+~~~
+sudo curl https://raw.github.com/scarwu/Pointless/master/scripts/install.sh | sh
+~~~
+
+## Commands
+
+* [Blog](https://github.com/scarwu/Pointless/wiki/command-blog)
+* [Post](https://github.com/scarwu/Pointless/wiki/command-post)
+* [Server](https://github.com/scarwu/Pointless/wiki/command-server)
+* [Update](https://github.com/scarwu/Pointless/wiki/command-update)
